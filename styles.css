@@ -256,6 +256,11 @@ p { margin: 0; }
   box-shadow: 0 30px 60px rgba(10, 22, 32, .25);
 }
 .about__badge svg { width: 52%; }
+.about__photo {
+  margin: 0; aspect-ratio: 4 / 5; border-radius: 24px; overflow: hidden;
+  background: var(--ink); box-shadow: 0 30px 60px rgba(10, 22, 32, .25);
+}
+.about__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
 .about h2 { font-size: clamp(28px, 3.2vw, 40px); font-weight: 800; margin-bottom: 22px; }
 .about__copy p:not(.eyebrow) { color: var(--text-2); font-size: 17.5px; margin-bottom: 14px; }
 .about__where { font: 500 14px var(--mono) !important; color: var(--navy) !important; margin-top: 22px; }
@@ -350,6 +355,7 @@ p { margin: 0; }
   .principles { grid-template-columns: 1fr; gap: 24px; }
   .about { grid-template-columns: 1fr; gap: 36px; }
   .about__badge { width: 160px; border-radius: 20px; }
+  .about__photo { width: 200px; border-radius: 20px; }
   .footer__legal { margin-left: 0; width: 100%; }
 }
 
