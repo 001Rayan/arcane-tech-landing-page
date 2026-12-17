@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    { "source": "/contact", "destination": "/#contato", "permanent": true },
+    { "source": "/contato", "destination": "/#contato", "permanent": true },
+    { "source": "/contatos", "destination": "/#contato", "permanent": true },
+    { "source": "/fale-conosco", "destination": "/#contato", "permanent": true },
+    { "source": "/sobre", "destination": "/#sobre", "permanent": true },
+    { "source": "/about", "destination": "/#sobre", "permanent": true },
+    { "source": "/solucoes", "destination": "/#solucoes", "permanent": true },
+    { "source": "/servicos", "destination": "/#solucoes", "permanent": true },
+    { "source": "/casos", "destination": "/#casos", "permanent": true },
+    { "source": "/index.html", "destination": "/", "permanent": true }
+  ]
+}
